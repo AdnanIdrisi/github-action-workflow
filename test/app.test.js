@@ -21,7 +21,7 @@ test('GET /hello responds with the greeting', async () => {
   const response = await fetch(`${baseUrl}/hello`);
 
   assert.equal(response.status, 200);
-  assert.equal(await response.text(), 'Hello from Adnan Idrisi');
+  assert.equal(await response.text(), 'Hello from Adnan Idrisi! Welcome Back');
 });
 
 test('GET /bye responds with the goodbye', async () => {
